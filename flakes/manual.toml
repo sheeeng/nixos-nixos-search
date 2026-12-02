@@ -253,6 +253,11 @@ repo = "flake-compat"
 
 [[sources]]
 type = "github"
+owner = "erencanucarr"
+repo = "flea.nix"
+
+[[sources]]
+type = "github"
 owner = "JuxGD"
 repo = "septabee-nix"
 
@@ -320,6 +325,11 @@ repo = "declarative-flatpak"
 type = "github"
 owner = "input-output-hk"
 repo = "haskell.nix"
+
+[[sources]]
+type = "github"
+owner = "it-zone"
+repo = "flake-gomodel"
 
 [[sources]]
 type = "github"
@@ -732,11 +742,6 @@ repo = "neuropil"
 type = "gitlab"
 owner = "pinage404"
 repo = "nix-sandboxes"
-
-[[sources]]
-type = "gitlab"
-owner = "simple-nixos-mailserver"
-repo = "nixos-mailserver"
 
 [[sources]]
 type = "gitlab"
